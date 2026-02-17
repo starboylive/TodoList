@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>To-Do</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app" aria-label="To-Do App">
+    <section class="card">
+      <header class="hd">
+        <h1 class="ttl">To-Do</h1>
+        <p class="sub">Keep it simple. Ship it.</p>
+      </header>
+
+      <div class="row">
+        <input id="in" class="in" type="text" placeholder="Add a task…" autocomplete="off" />
+        <button id="add" class="btn" type="button">Add</button>
+      </div>
+
+      <div class="bar">
+        <div class="seg" role="tablist" aria-label="Filters">
+          <button class="seg__b is-on" data-flt="all" type="button">All</button>
+          <button class="seg__b" data-flt="act" type="button">Active</button>
+          <button class="seg__b" data-flt="done" type="button">Done</button>
+        </div>
+
+        <div class="meta">
+          <span id="cnt" class="cnt">0</span>
+          <button id="clr" class="lnk" type="button">Clear done</button>
+        </div>
+      </div>
+
+      <ul id="ls" class="ls" aria-label="Tasks"></ul>
+
+      <p id="emp" class="emp" hidden>No tasks yet. Add one 👀</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
